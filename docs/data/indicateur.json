@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-28T14:43+00:00",
+ "genere_le": "2026-12-29T13:51+00:00",
  "dernier_releve": "2026-12-28",
  "sources": {
   "serie": "API data.education.gouv.fr",
@@ -569,7 +569,7 @@
   }
  ],
  "profils": {
-  "date_collecte": "2026-12-28",
+  "date_collecte": "2026-12-29",
   "totaux": {
    "Chefs d’établissement": 197,
    "Enseignants": 552,
